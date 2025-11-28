@@ -1,0 +1,49 @@
+* {
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./workimage.jpg);
+
+}
+
+h1 {
+    background-color: yellow;
+    padding: 20px 50px;
+    font-size: xx-large;
+    font-family: 'Times New Roman', Times, serif;
+    color: blue;
+    border-radius: 20px;
+    border: 8px solid pink;
+    outline: 2px solid white;
+    outline-offset: 8px;
+    position: fixed;
+    right: 30px;
+    top: 40px;
+}
+
+h2 {
+    color: white;
+    font-size: 4rem;
+    position: fixed;
+    left: 20px;
+    bottom: 250px;
+    text-shadow: 5px 5px 5px red, 8px 8px 7px greenyellow;
+}
+
+button {
+    background-color: blue;
+    padding: 30px 70px;
+    font-weight: bolder;
+    font-size: x-large;
+    border: 1px solid white;
+    position: fixed;
+    bottom: 100px;
+    left: 50%;
+    cursor: pointer;
+    box-shadow: 20px 10px 20px blue;
+    /* transition: box-shadow 0.8s ease; */
+    border-radius: 10px;
+}
